@@ -1,1 +1,24 @@
+# Insert csv files into the created tables
+
+## 1) Go to the 'datawarehouse' under the databases, go to bronze schema and click on tables.
+
+## 2) Right click on the table you will see an option of "Import/Export Data.." click on it.
+
+## 3) You will see three options as headers "General, Options, Columns".
+
+## 4) Click on "General" and select "Import" option, under the "filename" browse the csv files of the datasets. Don't import wrong files that is why we named tables according to csv files. Next Click on "format" and select "csv". Under the "Encoding" option select "UTF8". Leave other options as same.
+
+## 5) Now go to "Options" and select "Header", under "Delimiter" select ",".
+
+## 6) At last click on "OK" button.
+
+# You will be notified the data is imported.
+
+#Go to Query tool and start writing the query given below
+
+SELECT
+COUNT(*)
+FROM bronze.crm_cust_info;
+
+# You will get output as 18494.
 
