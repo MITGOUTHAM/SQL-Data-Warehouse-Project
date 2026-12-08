@@ -8,8 +8,9 @@ FROM bronze.erp_loc_a101;
 DROP TABLE IF EXISTS silver.erp_loc_a101;
 
 CREATE TABLE silver.erp_loc_a101(
-	cid		TEXT,
-	cntry	TEXT
+	cid					TEXT,
+	cntry				TEXT,
+	dwh_create_date 	TIMESTAMP DEFAULT NOW()
 );
 
 INSERT INTO silver.erp_loc_a101(
