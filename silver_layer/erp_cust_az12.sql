@@ -16,9 +16,10 @@ FROM bronze.erp_cust_az12;
 DROP TABLE IF EXISTS silver.erp_cust_az12;
 
 CREATE TABLE silver.erp_cust_az12(
-	cid 	TEXT,
-	bdate	DATE,
-	gen		TEXT
+	cid 				TEXT,
+	bdate				DATE,
+	gen					TEXT,
+	dwh_create_date 	TIMESTAMP DEFAULT NOW()
 );
 
 INSERT INTO silver.erp_cust_az12(
